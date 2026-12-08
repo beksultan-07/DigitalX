@@ -1,5 +1,6 @@
 {
   "name": "digitalx-atelier",
+  "homepage": "https://beksultan-07.github.io/DigitalX",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -8,7 +9,10 @@
     "build": "vite build",
     "preview": "vite preview",
     "test": "vitest run",
-    "build:single": "vite build --mode single --outDir dist-single"
+    "build:single": "vite build --mode single --outDir dist-single",
+    
+    "deploy": "gh-pages -d dist",
+    "predeploy": "npm run build"
   },
   "dependencies": {
     "react": "^19.3.1",
@@ -20,6 +24,7 @@
     "@testing-library/react": "^16.3.3",
     "@testing-library/user-event": "^14.6.9",
     "@vitejs/plugin-react": "^6.1.2",
+    "gh-pages": "^6.3.0",
     "jsdom": "^31.0.0",
     "vite": "^8.3.6",
     "vite-plugin-singlefile": "^2.3.4",
